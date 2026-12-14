@@ -26,7 +26,7 @@
         <microprofile-graphql-api.version>2.0</microprofile-graphql-api.version>
         <smallrye-context-propagation.version>2.4.0</smallrye-context-propagation.version>
         <smallrye-graphql.version>3.0.0</smallrye-graphql.version>
-        <surefire.version>3.6.1</surefire.version>
+        <surefire.version>3.7.0</surefire.version>
         <lombok.version>1.18.48</lombok.version>
     </properties>
 
